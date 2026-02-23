@@ -28,12 +28,12 @@ class ProfilePage extends StatelessWidget {
 
               // profilepic w border
               Container(
-                padding: const EdgeInsets.all(8),
+                padding: const EdgeInsets.all(7),
                 decoration: BoxDecoration(
                   shape: BoxShape.circle, border: Border.all(color: Colors.purple, width: 3),
                 ),
                 child: const CircleAvatar(
-                  radius: 90, backgroundImage: AssetImage('assets/images/profile.jpg'),
+                  radius: 95, backgroundImage: AssetImage('assets/images/profile.jpg'),
                 ),
               ),
 
@@ -41,7 +41,7 @@ class ProfilePage extends StatelessWidget {
 
               //myname
               const Text('Ghelorie P. Manondo',
-                style: TextStyle (fontSize: 24, fontWeight: FontWeight.bold, letterSpacing: 2, color: Colors.white,
+                style: TextStyle (fontSize: 25, fontWeight: FontWeight.bold, letterSpacing: 10, color: Colors.white,
                 ),
               ),
 
@@ -49,17 +49,17 @@ class ProfilePage extends StatelessWidget {
 
               //title
               const Text('Student Developer',
-                style: TextStyle (fontSize: 16, color: Color(0xFFFFB6C1),
+                style: TextStyle (fontSize: 20, letterSpacing: 5, color: Color(0xFFFFB6C1),
                 ),
               ),
 
-              const SizedBox(height: 20),
+              const SizedBox(height: 20), 
 
               const Divider(
                 color: Colors.purple, thickness: 2.5,
               ),
 
-              const SizedBox(height: 35),
+              const SizedBox(height: 20),
 
               Row (
                 children: [
